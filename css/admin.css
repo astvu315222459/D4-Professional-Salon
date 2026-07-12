@@ -1,0 +1,234 @@
+/* =====================================================================
+   File: css/admin.css
+   Description: Styles for the Admin Login and Admin Dashboard area.
+   Theme: Black, White & Gold - matches the public site.
+   ===================================================================== */
+
+/* ---------------- LOGIN PAGE ---------------- */
+.admin-login-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0d0d0d 0%, #262626 60%, #0d0d0d 100%);
+    padding: 20px;
+}
+.admin-login-card {
+    background: var(--color-white);
+    width: 100%;
+    max-width: 420px;
+    border-radius: 18px;
+    padding: 45px 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    text-align: center;
+}
+.admin-login-card .logo-icon {
+    width: 70px; height: 70px;
+    background: var(--color-black);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px;
+}
+.admin-login-card .logo-icon i { color: var(--color-gold); font-size: 28px; }
+.admin-login-card h2 { margin-bottom: 6px; }
+.admin-login-card > p { color: #777; margin-bottom: 30px; font-size: 14px; }
+.admin-login-card form { text-align: left; }
+.back-to-site {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #999;
+}
+.back-to-site:hover { color: var(--color-gold); }
+
+/* ---------------- DASHBOARD LAYOUT ---------------- */
+.admin-body {
+    background: var(--color-gray-light);
+    min-height: 100vh;
+}
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    width: 260px;
+    background: var(--color-black);
+    color: var(--color-white);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+.admin-sidebar .sidebar-logo {
+    padding: 28px 24px;
+    border-bottom: 1px solid #262626;
+}
+.admin-sidebar .sidebar-logo h2 { font-size: 20px; }
+.admin-sidebar .sidebar-logo span { color: var(--color-gold); font-size: 12px; letter-spacing: 1px; }
+.admin-nav { flex: 1; padding: 20px 0; }
+.admin-nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    color: #ccc;
+    font-size: 14px;
+    font-weight: 500;
+    border-left: 3px solid transparent;
+    transition: var(--transition);
+}
+.admin-nav a i { width: 18px; color: var(--color-gold); }
+.admin-nav a:hover, .admin-nav a.active {
+    background: rgba(212,175,55,0.1);
+    color: var(--color-white);
+    border-left-color: var(--color-gold);
+}
+.sidebar-footer { padding: 20px 24px; border-top: 1px solid #262626; }
+.sidebar-footer a { color: #ccc; font-size: 14px; display: flex; align-items: center; gap: 10px; }
+.sidebar-footer a:hover { color: var(--color-gold); }
+
+/* Main content */
+.admin-main { flex: 1; padding: 30px 35px; overflow-x: hidden; }
+.admin-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.admin-topbar h1 { font-size: 26px; }
+.admin-welcome { color: #666; font-size: 14px; }
+.admin-welcome strong { color: var(--color-black); }
+
+/* Stat cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+.stat-card {
+    background: var(--color-white);
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: var(--transition);
+}
+.stat-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.stat-icon {
+    width: 55px; height: 55px;
+    border-radius: 12px;
+    background: var(--color-black);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+}
+.stat-icon i { color: var(--color-gold); font-size: 22px; }
+.stat-info h3 { font-size: 26px; }
+.stat-info p { color: #777; font-size: 13px; }
+
+/* Panels / cards */
+.admin-panel {
+    background: var(--color-white);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    padding: 28px;
+    margin-bottom: 30px;
+}
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.panel-header h3 { font-size: 19px; }
+
+/* Tables */
+.admin-table-wrap { overflow-x: auto; }
+table.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+table.admin-table thead { background: var(--color-gray-light); }
+table.admin-table th, table.admin-table td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 13.5px;
+    border-bottom: 1px solid #eee;
+}
+table.admin-table th { color: #555; text-transform: uppercase; font-size: 11.5px; letter-spacing: 0.5px; }
+table.admin-table tbody tr:hover { background: #fafafa; }
+
+.action-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.icon-btn {
+    width: 34px; height: 34px;
+    border-radius: 8px;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 13px;
+}
+.icon-btn.edit { background: #e0f0ff; color: #0a63b7; }
+.icon-btn.edit:hover { background: #0a63b7; color: #fff; }
+.icon-btn.delete { background: #fdeaea; color: #b3261e; }
+.icon-btn.delete:hover { background: #b3261e; color: #fff; }
+
+.status-select {
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1.5px solid #ddd;
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+/* Search bar in admin */
+.admin-search {
+    display: flex;
+    gap: 10px;
+}
+.admin-search input {
+    padding: 10px 16px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    min-width: 240px;
+}
+.admin-search input:focus { outline: none; border-color: var(--color-gold); }
+
+/* Modal-style inline form card (used for add/edit service & staff) */
+.inline-form-card {
+    background: var(--color-gray-light);
+    border: 1.5px dashed #ddd;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+@media (max-width: 992px) {
+    .admin-sidebar { width: 210px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .admin-wrapper { flex-direction: column; }
+    .admin-sidebar { width: 100%; height: auto; position: relative; }
+    .admin-nav { display: flex; overflow-x: auto; padding: 10px; }
+    .admin-nav a { border-left: none; border-bottom: 3px solid transparent; white-space: nowrap; }
+    .admin-nav a:hover, .admin-nav a.active { border-left-color: transparent; border-bottom-color: var(--color-gold); }
+    .sidebar-footer { display: none; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .admin-main { padding: 20px; }
+}

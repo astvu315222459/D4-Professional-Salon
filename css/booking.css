@@ -1,0 +1,134 @@
+/* =====================================================================
+   File: css/booking.css
+   Description: Styles specific to the Appointment Booking page and
+   the My Bookings page (form card, stepper look, bookings table).
+   ===================================================================== */
+
+.booking-section {
+    padding: 80px 0;
+    background: var(--color-gray-light);
+}
+
+.booking-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--color-white);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    padding: 45px;
+}
+
+.booking-card h2 {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+.booking-card > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+.form-actions .btn-reset {
+    background: transparent;
+    border: 2px solid #ccc;
+    color: #555;
+}
+.form-actions .btn-reset:hover {
+    border-color: var(--color-black);
+    color: var(--color-black);
+}
+
+/* ---------------- My Bookings Page ---------------- */
+.mybookings-section {
+    padding: 80px 0;
+    background: var(--color-white);
+    min-height: 60vh;
+}
+
+.search-box {
+    max-width: 500px;
+    margin: 0 auto 45px;
+    display: flex;
+    gap: 12px;
+}
+.search-box input {
+    flex: 1;
+    padding: 13px 16px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+}
+.search-box input:focus {
+    outline: none;
+    border-color: var(--color-gold);
+}
+
+.table-wrap {
+    overflow-x: auto;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+table.bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 800px;
+    background: var(--color-white);
+}
+table.bookings-table thead {
+    background: var(--color-black);
+    color: var(--color-white);
+}
+table.bookings-table th,
+table.bookings-table td {
+    padding: 15px 18px;
+    text-align: left;
+    font-size: 14px;
+}
+table.bookings-table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: var(--transition);
+}
+table.bookings-table tbody tr:hover {
+    background: #faf6ea;
+}
+
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    text-transform: capitalize;
+}
+.status-pending   { background: #fff4d6; color: #a67c00; }
+.status-confirmed { background: #e0f0ff; color: #0a63b7; }
+.status-completed { background: #e6f6ec; color: #1e7e42; }
+.status-cancelled { background: #fdeaea; color: #b3261e; }
+
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: #777;
+}
+.no-results i {
+    font-size: 50px;
+    color: var(--color-gold);
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .form-row { grid-template-columns: 1fr; }
+    .booking-card { padding: 28px 20px; }
+    .search-box { flex-direction: column; }
+}
